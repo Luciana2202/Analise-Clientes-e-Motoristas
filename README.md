@@ -55,7 +55,7 @@ O projeto foi estruturado utilizando **modelo dimensional (Star Schema)**, permi
 
 ## 🖼️ Dashboards
 
-![Carteira do Cliente](imagens/dashboard_clientes.png)
+![Carteira do Cliente](imagens/dashboard_cliente.png)
 
 ![Análise de Motoristas](imagens/dashboard_motorista.png)
 ---
